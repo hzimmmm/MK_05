@@ -1,0 +1,91 @@
+
+body {
+    background-color: #FFFDD0;
+    color: #333333;
+    font-family: Arial, sans-serif;
+}
+
+.main-navbar {
+    background-color: #8B7653;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #FFFDD0;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+}
+
+.home-section {
+    background-color: #FFFDD0;
+    padding: 100px 0;
+}
+
+.about-section {
+    background-color: #C3B091;
+}
+
+.about-image {
+    background-color: #FFFDD0;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.services-section {
+    background-color: #FFFDD0;
+}
+
+.service-card {
+    background-color: #C3B091;
+    border: none;
+    padding: 15px;
+}
+
+.modules-section {
+    background-color: #C3B091;
+}
+
+.module-card {
+    background-color: #FFFDD0;
+    border: none;
+    padding: 15px;
+    transition: transform 0.3s;
+}
+
+.module-card:hover {
+    transform: translateY(-5px);
+}
+
+.module-button {
+    background-color: #8B7653;
+    color: #ffffff;
+}
+
+.module-button:hover {
+    background-color: #6F5B3E;
+    color: #ffffff;
+}
+
+.contact-section {
+    background-color: #FFFDD0;
+}
+
+.main-button {
+    background-color: #8B7653;
+    color: #ffffff;
+}
+
+.main-button:hover {
+    background-color: #6F5B3E;
+    color: #ffffff;
+}
+
+.footer-section {
+    background-color: #8B7653;
+    color: #ffffff;
+}
